@@ -1,14 +1,25 @@
 # Matplotlib style for figures in papers and theses.
-# Use it with:  plt.style.use('paper.mplstyle')
-# Text is 9 pt Computer Modern, matching a LaTeX document; figures are sized
-# for a single column (see paperfig.py for other widths).
+# Use it with:
+#     import paperfig                   # makes the Latin Modern fonts available
+#     plt.style.use('paper.mplstyle')
+# Text is 9 pt Latin Modern Sans (the sans-serif version of LaTeX's Computer
+# Modern); figures are sized for a single column (see paperfig.py for other widths).
+#
+# For a different font, add a font style after this one:
+#     plt.style.use(['paper.mplstyle', 'paper-serif.mplstyle'])       Computer Modern (serif)
+#     plt.style.use(['paper.mplstyle', 'paper-helvetica.mplstyle'])   Helvetica / Arial
 
-# ---- Fonts: Computer Modern, like LaTeX ----
-font.family:          serif
-font.serif:           cmr10, STIXGeneral, DejaVu Serif
-mathtext.fontset:     cm
-axes.formatter.use_mathtext: True   # proper minus signs with cmr10
-axes.unicode_minus:   True
+# ---- Fonts: Latin Modern Sans, with matching sans-serif math ----
+font.family:          sans-serif
+font.sans-serif:      LM Sans 10, DejaVu Sans
+mathtext.fontset:     custom
+mathtext.rm:          LM Sans 10
+mathtext.it:          LM Sans 10:italic
+mathtext.bf:          LM Sans 10:bold
+mathtext.sf:          LM Sans 10
+mathtext.fallback:    cm            # symbols Latin Modern Sans lacks come from Computer Modern
+axes.formatter.use_mathtext: False
+axes.unicode_minus:   True          # a real minus sign on tick labels
 
 # ---- Font sizes (pt) ----
 font.size:            9

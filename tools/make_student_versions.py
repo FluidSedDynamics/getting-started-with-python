@@ -12,8 +12,8 @@ that copy, replaces every "# Solution" cell with a blank "# Your code here"
 cell. Any comment lines right after "# Solution" (hints) are kept. All outputs
 are cleared.
 
-Helper files that notebooks import or load (*.py and *.mplstyle) are copied
-from completed/ to notebooks/ unchanged.
+Helper files that notebooks import or load (*.py and *.mplstyle, and anything
+in a completed/fonts/ folder) are copied from completed/ to notebooks/ unchanged.
 
 Run it from the repository root after editing a completed notebook:
 
@@ -68,13 +68,15 @@ def main() -> int:
             target.parent.mkdir(exist_ok=True)
             target.write_text(text, encoding="utf-8")
     helpers = [f for f in root.glob("*/completed/*") if f.suffix in HELPER_SUFFIXES]
+    helpers += [f for f in root.glob("*/completed/fonts/*") if f.is_file()]   # fonts for paperfig.py
     for src in sorted(helpers):
-        target = src.parent.parent / "notebooks" / src.name
+        module = next(p for p in src.parents if p.name == "completed").parent
+        target = module / "notebooks" / src.relative_to(module / "completed")
         if target.exists() and target.read_bytes() == src.read_bytes():
             continue
         stale.append(target.relative_to(root))
         if not check:
-            target.parent.mkdir(exist_ok=True)
+            target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(src.read_bytes())
     for path in stale:
         print(("out of date: " if check else "wrote: ") + str(path))

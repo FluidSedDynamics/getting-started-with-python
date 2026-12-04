@@ -1,0 +1,10 @@
+# Font add-on for paper.mplstyle: Computer Modern (serif), LaTeX's default font.
+# Use it after the main style:
+#     plt.style.use(['paper.mplstyle', 'paper-serif.mplstyle'])
+# Matplotlib includes these fonts, so nothing needs installing.
+
+font.family:          serif
+font.serif:           cmr10, STIXGeneral, DejaVu Serif
+mathtext.fontset:     cm
+axes.formatter.use_mathtext: True   # cmr10 has no minus sign, so draw tick labels with math text
+axes.unicode_minus:   True

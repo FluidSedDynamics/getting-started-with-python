@@ -1,0 +1,12 @@
+# Font add-on for paper.mplstyle: Helvetica, or Arial where Helvetica is missing.
+# Many journals ask for one of these in figures.
+# Use it after the main style:
+#     plt.style.use(['paper.mplstyle', 'paper-helvetica.mplstyle'])
+# macOS has Helvetica and Windows has Arial. On Linux and Colab, Liberation Sans
+# (which has the same letter widths as Arial) is used if it is installed.
+
+font.family:          sans-serif
+font.sans-serif:      Helvetica, Arial, Liberation Sans, DejaVu Sans
+mathtext.fontset:     stixsans      # sans-serif math that suits Helvetica
+axes.formatter.use_mathtext: False
+axes.unicode_minus:   True

@@ -1,7 +1,7 @@
 """Helpers for making figures for papers. Use with the paper.mplstyle style.
 
     import matplotlib.pyplot as plt
-    import paperfig
+    import paperfig                      # also makes the fonts in fonts/ available
 
     plt.style.use('paper.mplstyle')
     fig, axs = plt.subplots(1, 2, figsize=paperfig.size('double', aspect=0.4))
@@ -10,12 +10,34 @@
 
 import logging
 import string
+from pathlib import Path
 
 import numpy as np
+from matplotlib import font_manager
 
-# Embedding Matplotlib's Computer Modern fonts in a PDF makes the fontTools
-# library print harmless warnings about font timestamps. Hide them.
+# Embedding some fonts in a PDF makes the fontTools library print harmless
+# warnings about font timestamps. Hide them.
 logging.getLogger("fontTools").setLevel(logging.ERROR)
+
+FONT_DIR = Path(__file__).resolve().parent / "fonts"
+
+
+def add_fonts(folder=FONT_DIR):
+    """Make every font file (.otf, .ttf) in a folder available to Matplotlib.
+
+    Runs automatically on `import paperfig` for the fonts/ folder next to this
+    file, which holds Latin Modern Sans, the font paper.mplstyle uses.
+    Returns the names of the font families added.
+    """
+    files = [f for f in sorted(Path(folder).glob("*")) if f.suffix.lower() in (".otf", ".ttf")]
+    for f in files:
+        font_manager.fontManager.addfont(f)
+    added = {str(f) for f in files}
+    return sorted({e.name for e in font_manager.fontManager.ttflist if e.fname in added})
+
+
+if FONT_DIR.is_dir():
+    add_fonts()
 
 # Widths [in] of common LaTeX layouts. Check your journal's author guidelines,
 # or print \the\columnwidth and \the\textwidth in your LaTeX document
