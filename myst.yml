@@ -113,7 +113,9 @@ project:
 site:
   template: book-theme
   options:
+    logo: images/fsd-logo.svg
     logo_text: Python for Water and Earth Science
+    favicon: images/favicon.png
     style: ./site.css
   nav:
     - title: Our group

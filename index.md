@@ -62,7 +62,13 @@ After this site, the course [Modeling of Environmental Flows](https://kstrm.gith
 
 ## Who made this
 
-This site is written and maintained by the [Fluid & Sediment Dynamics Group](https://strom.cee.vt.edu/) in the Department of Civil and Environmental Engineering at Virginia Tech. We study sediment transport, environmental hydraulics, and geomorphology. Kyle Strom is the primary author and Tom Ashley the secondary author, and other members of the group have contributed.
+```{image} images/fsd-emblem.png
+:alt: The Fluid & Sediment Dynamics Group emblem. Sand, gravel, and flocs move between a riverbed and the water column, ringed by equations for settling velocity, the law of the wall, the Shields number, floc density, and Exner sediment conservation.
+:width: 300px
+:align: center
+```
+
+This site is written and maintained by the [Fluid & Sediment Dynamics Group](https://strom.cee.vt.edu/) in the Department of Civil and Environmental Engineering at Virginia Tech. We study sediment transport, environmental hydraulics, and geomorphology. Our emblem was drawn with Matplotlib, using the same tools this site teaches ([`tools/make_logo.py`](https://github.com/FluidSedDynamics/getting-started-with-python/blob/main/tools/make_logo.py)). Kyle Strom is the primary author and Tom Ashley the secondary author, and other members of the group have contributed.
 
 Found a mistake, or something that did not work on your computer? [Open an issue](https://github.com/FluidSedDynamics/getting-started-with-python/issues) on GitHub, or tell us in person.
 
