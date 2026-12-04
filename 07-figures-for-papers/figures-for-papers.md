@@ -1,5 +1,5 @@
 ---
-title: "06 Figures for papers"
+title: "07 Figures for papers"
 ---
 
 ```{note}

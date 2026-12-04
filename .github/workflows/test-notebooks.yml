@@ -9,6 +9,7 @@ on:
       - '**/completed/*.ipynb'
       - '**/notebooks/*.ipynb'
       - 'tools/**'
+      - '06-python-files/**'
       - 'pyproject.toml'
       - 'environment.yml'
       - '.github/workflows/test-notebooks.yml'
@@ -47,10 +48,20 @@ jobs:
         shell: bash
         run: |
           status=0
-          for nb in */completed/*.ipynb; do
+          for nb in */completed/*.ipynb */example-project/*.ipynb; do
             echo "::group::$nb"
             (cd "$(dirname "$nb")" && uv run --with nbconvert jupyter nbconvert --to notebook --execute \
                 --ExecutePreprocessor.timeout=300 --output-dir="$RUNNER_TEMP" "$(basename "$nb")") || { echo "::error file=$nb::notebook failed"; status=1; }
             echo "::endgroup::"
           done
           exit $status
+      - name: Run the example script
+        run: uv run python 06-python-files/example-project/manning_table.py
+      - name: Install the example package into a fresh project
+        shell: bash
+        run: |
+          cd "$RUNNER_TEMP"
+          uv init --no-readme try-rivertools
+          cd try-rivertools
+          uv add --editable "$GITHUB_WORKSPACE/06-python-files/rivertools"
+          uv run python -c "import rivertools as rt; print(rt.manning_velocity(2.0, 0.0005), rt.units.cfs_to_cms(1000))"

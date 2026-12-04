@@ -22,7 +22,7 @@ Prefer conda? `conda env create -f environment.yml` with [Miniforge](https://con
 
 ## Layout
 
-Each module folder (`00-why-code` ... `11-git-github`) can contain:
+Each module folder (`00-why-code` ... `12-git-github`) can contain:
 
 - `<module-name>.md` (for example `setup.md`): the module's overview page
 - `notes/`: lesson notes in Markdown

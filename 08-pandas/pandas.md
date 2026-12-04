@@ -1,5 +1,5 @@
 ---
-title: "07 Pandas: working with data"
+title: "08 Pandas: working with data"
 ---
 
 ```{note}

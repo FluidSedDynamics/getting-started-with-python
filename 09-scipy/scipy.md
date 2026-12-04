@@ -1,5 +1,5 @@
 ---
-title: "08 SciPy: integrate, solve, fit"
+title: "09 SciPy: integrate, solve, fit"
 ---
 
 ```{note}

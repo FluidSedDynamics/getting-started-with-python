@@ -1,5 +1,5 @@
 ---
-title: "11 Git and GitHub"
+title: "12 Git and GitHub"
 ---
 
 ```{note}
