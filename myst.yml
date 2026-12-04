@@ -11,6 +11,9 @@ project:
   jupyter: false
   exclude:
     - README.md
+    - "**/README.md"
+    - "**/data/**"
+    - "tools/**"
     - LICENSE-CONTENT
     - "**/.ipynb_checkpoints/**"
     - "*/notebooks/**"
@@ -36,12 +39,18 @@ project:
     - title: "03 Python basics"
       children:
         - file: 03-python-basics/python-basics.md
+        - file: 03-python-basics/completed/01_calculator_and_variables.ipynb
+        - file: 03-python-basics/completed/02_functions.ipynb
+        - file: 03-python-basics/completed/03_lists_loops_decisions.ipynb
     - title: "04 NumPy: arrays and math"
       children:
         - file: 04-numpy/numpy.md
+        - file: 04-numpy/completed/01_numpy_arrays.ipynb
     - title: "05 Plotting with Matplotlib"
       children:
         - file: 05-plotting/plotting.md
+        - file: 05-plotting/completed/01_plotting_basics.ipynb
+        - file: 05-plotting/completed/02_plotting_field_data.ipynb
     - title: "06 Figures for papers"
       children:
         - file: 06-figures-for-papers/figures-for-papers.md

@@ -7,6 +7,8 @@ on:
     branches: [main]
     paths:
       - '**/completed/*.ipynb'
+      - '**/notebooks/*.ipynb'
+      - 'tools/**'
       - 'pyproject.toml'
       - 'environment.yml'
       - '.github/workflows/test-notebooks.yml'
@@ -38,6 +40,9 @@ jobs:
           PY
       - name: Install the lesson environment
         run: uv sync
+      - name: Check student notebooks are up to date
+        if: runner.os == 'Linux'
+        run: uv run python tools/make_student_versions.py --check || { echo '::error::Run "uv run python tools/make_student_versions.py" and commit the result'; exit 1; }
       - name: Execute completed notebooks
         shell: bash
         run: |

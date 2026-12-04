@@ -30,6 +30,16 @@ Each module folder (`00-why-code` ... `11-git-github`) can contain:
 - `completed/`: worked notebooks with outputs (these are shown on the site)
 - `exercises/`: practice problems
 
+## Editing notebooks
+
+Edit and run the **completed** notebook in `<module>/completed/`. In any code cell that students should fill in themselves, make the first line `# Solution` (comment lines right after it are kept as hints). Then regenerate the student versions:
+
+```bash
+uv run python tools/make_student_versions.py
+```
+
+CI fails if the student versions in `notebooks/` are out of date.
+
 ## Building the site locally
 
 ```bash
