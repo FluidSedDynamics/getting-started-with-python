@@ -2,20 +2,6 @@ version: 1
 project:
   title: Python for Water and Earth Science
   description: Get set up with Python, Jupyter notebooks, and VS Code, and learn the scientific Python tools we use for river, fluid, and sediment research.
-  authors:
-    - name: Kyle Strom
-      url: https://strom.cee.vt.edu/
-      affiliations:
-        - vt
-    - name: Tom Ashley
-    - name: Fluid & Sediment Dynamics Group
-      url: https://strom.cee.vt.edu/
-      affiliations:
-        - vt
-  affiliations:
-    - id: vt
-      name: Virginia Tech
-      department: Civil and Environmental Engineering
   github: FluidSedDynamics/getting-started-with-python
   license:
     code: MIT

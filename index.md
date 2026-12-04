@@ -1,6 +1,21 @@
 ---
 title: Python for Water and Earth Science
 subtitle: Getting going with Python, Jupyter notebooks, and VS Code
+# Authors are listed here, not in myst.yml, so they show on the home page only.
+authors:
+  - name: Kyle Strom
+    url: https://strom.cee.vt.edu/
+    affiliations:
+      - vt
+  - name: Tom Ashley
+  - name: Fluid & Sediment Dynamics Group
+    url: https://strom.cee.vt.edu/
+    affiliations:
+      - vt
+affiliations:
+  - id: vt
+    name: Virginia Tech
+    department: Civil and Environmental Engineering
 ---
 
 This site gets new students in our group up and running with **scientific Python**. We use Python to process field and lab data, make figures for papers, and solve the equations behind our theory and models. We do not build apps. Everything here is aimed at doing science.
