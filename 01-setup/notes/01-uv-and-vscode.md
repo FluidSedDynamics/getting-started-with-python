@@ -41,7 +41,7 @@ You should see something like `uv 0.9.x`. If you get `command not found`, see [T
 
 ## Step 2: Install Git
 
-VS Code uses Git, and you will learn it in [module 11](../../11-git-github/index.md). Install it now so it is ready.
+VS Code uses Git, and you will learn it in [module 11](../../11-git-github/git-github.md). Install it now so it is ready.
 
 ::::{tab-set}
 :::{tab-item} macOS

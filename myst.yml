@@ -19,10 +19,10 @@ project:
     - file: index.md
     - title: "00 Why code?"
       children:
-        - file: 00-why-code/index.md
+        - file: 00-why-code/why-code.md
     - title: "01 Set up your computer"
       children:
-        - file: 01-setup/index.md
+        - file: 01-setup/setup.md
         - file: 01-setup/notes/01-uv-and-vscode.md
         - file: 01-setup/notes/02-miniforge.md
         - file: 01-setup/notes/03-colab.md
@@ -30,36 +30,36 @@ project:
         - file: 01-setup/notes/04-troubleshooting.md
     - title: "02 Jupyter notebooks in VS Code"
       children:
-        - file: 02-jupyter-vscode/index.md
+        - file: 02-jupyter-vscode/jupyter-vscode.md
         - file: 02-jupyter-vscode/completed/01_notebook_tour.ipynb
         - file: 02-jupyter-vscode/notes/01-markdown-latex-reference.md
     - title: "03 Python basics"
       children:
-        - file: 03-python-basics/index.md
+        - file: 03-python-basics/python-basics.md
     - title: "04 NumPy: arrays and math"
       children:
-        - file: 04-numpy/index.md
+        - file: 04-numpy/numpy.md
     - title: "05 Plotting with Matplotlib"
       children:
-        - file: 05-plotting/index.md
+        - file: 05-plotting/plotting.md
     - title: "06 Figures for papers"
       children:
-        - file: 06-figures-for-papers/index.md
+        - file: 06-figures-for-papers/figures-for-papers.md
     - title: "07 Pandas: working with data"
       children:
-        - file: 07-pandas/index.md
+        - file: 07-pandas/pandas.md
     - title: "08 SciPy: integrate, solve, fit"
       children:
-        - file: 08-scipy/index.md
+        - file: 08-scipy/scipy.md
     - title: "09 Case study: will Big Falls flood?"
       children:
-        - file: 09-case-study-big-falls/index.md
+        - file: 09-case-study-big-falls/case-study-big-falls.md
     - title: "10 Good habits"
       children:
-        - file: 10-good-habits/index.md
+        - file: 10-good-habits/good-habits.md
     - title: "11 Git and GitHub"
       children:
-        - file: 11-git-github/index.md
+        - file: 11-git-github/git-github.md
 site:
   template: book-theme
   options:

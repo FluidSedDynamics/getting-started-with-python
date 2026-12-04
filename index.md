@@ -33,18 +33,18 @@ Type the code yourself instead of copying and pasting it. It is slower, but you 
 
 | # | Module | You will be able to... |
 |---|---|---|
-| 00 | [Why code?](00-why-code/index.md) | explain what Python does for field, lab, and theory work |
-| 01 | [Set up your computer](01-setup/index.md) | run a notebook on your own machine with uv and VS Code |
-| 02 | [Jupyter notebooks in VS Code](02-jupyter-vscode/index.md) | write Markdown and LaTeX math, and run cells |
-| 03 | [Python basics](03-python-basics/index.md) | use variables, functions, lists, and loops |
-| 04 | [NumPy](04-numpy/index.md) | do math on whole arrays of data at once |
-| 05 | [Plotting with Matplotlib](05-plotting/index.md) | make clear, labeled plots |
-| 06 | [Figures for papers](06-figures-for-papers/index.md) | make figures sized and styled for a LaTeX manuscript |
-| 07 | [Pandas](07-pandas/index.md) | load, clean, and analyze USGS gage data |
-| 08 | [SciPy](08-scipy/index.md) | integrate, solve equations, and fit curves |
-| 09 | [Case study: will Big Falls flood?](09-case-study-big-falls/index.md) | put it all together on a real question |
-| 10 | [Good habits](10-good-habits/index.md) | organize projects and read error messages |
-| 11 | [Git and GitHub](11-git-github/index.md) | track your work and share it |
+| 00 | [Why code?](00-why-code/why-code.md) | explain what Python does for field, lab, and theory work |
+| 01 | [Set up your computer](01-setup/setup.md) | run a notebook on your own machine with uv and VS Code |
+| 02 | [Jupyter notebooks in VS Code](02-jupyter-vscode/jupyter-vscode.md) | write Markdown and LaTeX math, and run cells |
+| 03 | [Python basics](03-python-basics/python-basics.md) | use variables, functions, lists, and loops |
+| 04 | [NumPy](04-numpy/numpy.md) | do math on whole arrays of data at once |
+| 05 | [Plotting with Matplotlib](05-plotting/plotting.md) | make clear, labeled plots |
+| 06 | [Figures for papers](06-figures-for-papers/figures-for-papers.md) | make figures sized and styled for a LaTeX manuscript |
+| 07 | [Pandas](07-pandas/pandas.md) | load, clean, and analyze USGS gage data |
+| 08 | [SciPy](08-scipy/scipy.md) | integrate, solve equations, and fit curves |
+| 09 | [Case study: will Big Falls flood?](09-case-study-big-falls/case-study-big-falls.md) | put it all together on a real question |
+| 10 | [Good habits](10-good-habits/good-habits.md) | organize projects and read error messages |
+| 11 | [Git and GitHub](11-git-github/git-github.md) | track your work and share it |
 
 ## Getting the files
 
@@ -53,7 +53,7 @@ The fastest way to get everything is to download this repository:
 1. Go to the [GitHub repository](https://github.com/FluidSedDynamics/getting-started-with-python).
 2. Click the green **Code** button, then **Download ZIP**, and unzip it somewhere sensible, such as your `Documents` folder. (The unzipped folder is named `getting-started-with-python-main`. You can rename it to `getting-started-with-python`.).
 
-Once you reach [module 11](11-git-github/index.md) you will learn the better way, `git clone`.
+Once you reach [module 11](11-git-github/git-github.md) you will learn the better way, `git clone`.
 
 ## Where to go next
 

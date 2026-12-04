@@ -16,19 +16,19 @@ Instruments in the field produce far more data than anyone can handle by hand. F
 
 In each case the job is the same: **process the data from the instrument, then visualize it.**
 
-→ You will learn this in [07 Pandas](../07-pandas/index.md) with real USGS data from the New River.
+→ You will learn this in [07 Pandas](../07-pandas/pandas.md) with real USGS data from the New River.
 
 ## 2. Laboratory
 
 Flume experiments, particle image velocimetry (PIV), and experimental landscapes generate images and time series by the gigabyte. Again: **process, then visualize.**
 
-→ You will learn this in [04 NumPy](../04-numpy/index.md), [05 Plotting](../05-plotting/index.md), and [06 Figures for papers](../06-figures-for-papers/index.md).
+→ You will learn this in [04 NumPy](../04-numpy/numpy.md), [05 Plotting](../05-plotting/plotting.md), and [06 Figures for papers](../06-figures-for-papers/figures-for-papers.md).
 
 ## 3. Theory and simulation
 
 To ask *"Will my house flood?"* or *"Where does mud from the Mississippi go?"* we **solve governing equations**. Sometimes the goal is to develop theory and sometimes it is to make predictions. Examples are Manning's equation for flow depth or the 3D advection–diffusion equation for suspended mud.
 
-→ You will start this in [08 SciPy](../08-scipy/index.md), and the [Modeling of Environmental Flows](https://kstrm.github.io/modeling-environmental-flows/) course takes it much further.
+→ You will start this in [08 SciPy](../08-scipy/scipy.md), and the [Modeling of Environmental Flows](https://kstrm.github.io/modeling-environmental-flows/) course takes it much further.
 
 ## Why Python?
 
@@ -39,4 +39,4 @@ To ask *"Will my house flood?"* or *"Where does mud from the Mississippi go?"* w
 
 ## First, think of it as a fancy calculator
 
-You do not need to know how to program to start. Python can be used like a really nice calculator, and you build from there. That is exactly where [module 03](../03-python-basics/index.md) begins. First, [set up your computer](../01-setup/index.md).
+You do not need to know how to program to start. Python can be used like a really nice calculator, and you build from there. That is exactly where [module 03](../03-python-basics/python-basics.md) begins. First, [set up your computer](../01-setup/setup.md).

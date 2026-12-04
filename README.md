@@ -18,13 +18,13 @@ This repository replaces [kstrm/Starting-out-with-python](https://github.com/kst
 
 4. Open `01-setup/completed/check_install.ipynb`, select the `.venv` kernel, and click **Run All**.
 
-Prefer conda? `conda env create -f environment.yml` with [Miniforge](https://conda-forge.org/download/). Full instructions are in [module 01](01-setup/index.md).
+Prefer conda? `conda env create -f environment.yml` with [Miniforge](https://conda-forge.org/download/). Full instructions are in [module 01](01-setup/setup.md).
 
 ## Layout
 
 Each module folder (`00-why-code` ... `11-git-github`) can contain:
 
-- `index.md`: the module's overview page
+- `<module-name>.md` (for example `setup.md`): the module's overview page
 - `notes/`: lesson notes in Markdown
 - `notebooks/`: student versions of the notebooks (with blanks)
 - `completed/`: worked notebooks with outputs (these are shown on the site)
