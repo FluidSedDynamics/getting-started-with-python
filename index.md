@@ -62,6 +62,14 @@ After this site, the course [Modeling of Environmental Flows](https://kstrm.gith
 
 ## Who made this
 
-This site is written and maintained by the [Fluid & Sediment Dynamics Group](https://strom.cee.vt.edu/) in the Department of Civil and Environmental Engineering at Virginia Tech. We study sediment transport, environmental hydraulics, and geomorphology. Kyle Strom is the primary author, and other members of the group have contributed.
+This site is written and maintained by the [Fluid & Sediment Dynamics Group](https://strom.cee.vt.edu/) in the Department of Civil and Environmental Engineering at Virginia Tech. We study sediment transport, environmental hydraulics, and geomorphology. Kyle Strom is the primary author and Tom Ashley the secondary author, and other members of the group have contributed.
 
 Found a mistake, or something that did not work on your computer? [Open an issue](https://github.com/FluidSedDynamics/getting-started-with-python/issues) on GitHub, or tell us in person.
+
+## How to cite
+
+If these materials helped your research or teaching, please cite them:
+
+> Strom, K., Ashley, T., and the Fluid & Sediment Dynamics Group (2026). *Python for Water and Earth Science*. Virginia Tech. https://fluidseddynamics.github.io/getting-started-with-python/
+
+On GitHub, the **Cite this repository** button in the right-hand sidebar gives the same citation in APA and BibTeX formats.

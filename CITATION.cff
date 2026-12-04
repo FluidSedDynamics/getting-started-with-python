@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+type: software
+title: "Python for Water and Earth Science"
+abstract: >-
+  Training materials from the Fluid & Sediment Dynamics Group at Virginia Tech
+  for getting started with scientific Python: uv and VS Code, Jupyter
+  notebooks, NumPy, Matplotlib, pandas, SciPy, figures for papers, and Git.
+authors:
+  - family-names: Strom
+    given-names: Kyle
+    affiliation: Virginia Tech
+  - family-names: Ashley
+    given-names: Tom
+  - name: Fluid & Sediment Dynamics Group, Virginia Tech
+    website: https://strom.cee.vt.edu/
+url: https://fluidseddynamics.github.io/getting-started-with-python/
+repository-code: https://github.com/FluidSedDynamics/getting-started-with-python
+license:
+  - MIT
+  - CC-BY-NC-4.0
+keywords:
+  - Python
+  - Jupyter
+  - teaching
+  - hydraulics
+  - sediment transport

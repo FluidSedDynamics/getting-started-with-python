@@ -51,7 +51,13 @@ The site is built and published to GitHub Pages automatically on every push to `
 
 ## Who made this
 
-Written and maintained by the [Fluid & Sediment Dynamics Group](https://strom.cee.vt.edu/) at Virginia Tech. Kyle Strom is the primary author, and other members of the group have contributed.
+Written and maintained by the [Fluid & Sediment Dynamics Group](https://strom.cee.vt.edu/) at Virginia Tech. Kyle Strom is the primary author and Tom Ashley the secondary author, and other members of the group have contributed.
+
+## How to cite
+
+Strom, K., Ashley, T., and the Fluid & Sediment Dynamics Group (2026). *Python for Water and Earth Science*. Virginia Tech. https://fluidseddynamics.github.io/getting-started-with-python/
+
+See [CITATION.cff](CITATION.cff), or use **Cite this repository** on GitHub for APA and BibTeX.
 
 ## License
 
