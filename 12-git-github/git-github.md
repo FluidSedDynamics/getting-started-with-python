@@ -20,7 +20,7 @@ You can do everything in this module from VS Code's **Source Control** panel, an
 
 ## Lessons
 
-1. [What Git is, and setting it up](notes/01-setup.md)
+1. [What Git is, and setting it up](notes/01-git-setup.md)
 2. [Your first repository](notes/02-first-repository.md)
 3. [GitHub: backing up and sharing](notes/03-github.md)
 4. [Notebooks, data, and sharing](notes/04-notebooks-and-data.md), ending with the final project: put your Big Falls case study on GitHub

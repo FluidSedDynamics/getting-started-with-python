@@ -94,7 +94,7 @@ project:
     - title: "12 Git and GitHub"
       children:
         - file: 12-git-github/git-github.md
-        - file: 12-git-github/notes/01-setup.md
+        - file: 12-git-github/notes/01-git-setup.md
         - file: 12-git-github/notes/02-first-repository.md
         - file: 12-git-github/notes/03-github.md
         - file: 12-git-github/notes/04-notebooks-and-data.md
