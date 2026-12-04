@@ -59,3 +59,9 @@ Once you reach [module 12](12-git-github/git-github.md) you will learn the bette
 ## Where to go next
 
 After this site, the course [Modeling of Environmental Flows](https://kstrm.github.io/modeling-environmental-flows/) uses the same tools to solve ODEs and PDEs for rivers and estuaries.
+
+## Who made this
+
+This site is written and maintained by the [Fluid & Sediment Dynamics Group](https://strom.cee.vt.edu/) in the Department of Civil and Environmental Engineering at Virginia Tech. We study sediment transport, environmental hydraulics, and geomorphology. Kyle Strom is the primary author, and other members of the group have contributed.
+
+Found a mistake, or something that did not work on your computer? [Open an issue](https://github.com/FluidSedDynamics/getting-started-with-python/issues) on GitHub, or tell us in person.

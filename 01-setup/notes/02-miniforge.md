@@ -1,5 +1,5 @@
 ---
-title: Alternative: Miniforge (conda)
+title: "Alternative: Miniforge (conda)"
 ---
 
 [Miniforge](https://conda-forge.org/download/) is a minimal installer for **conda** that uses only the free, community-run **conda-forge** channel. Choose it instead of uv if:

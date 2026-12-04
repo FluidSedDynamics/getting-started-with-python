@@ -49,6 +49,10 @@ myst start              # live preview at http://localhost:3000
 
 The site is built and published to GitHub Pages automatically on every push to `main` (see `.github/workflows/deploy.yml`). The **Test notebooks** workflow reruns every completed notebook on Linux, macOS, and Windows.
 
+## Who made this
+
+Written and maintained by the [Fluid & Sediment Dynamics Group](https://strom.cee.vt.edu/) at Virginia Tech. Kyle Strom is the primary author, and other members of the group have contributed.
+
 ## License
 
 - **Code and notebooks:** [MIT](LICENSE)
