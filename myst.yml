@@ -80,6 +80,9 @@ project:
     - title: "10 Case study: will Big Falls flood?"
       children:
         - file: 10-case-study-big-falls/case-study-big-falls.md
+        - file: 10-case-study-big-falls/completed/01_flood_frequency.ipynb
+        - file: 10-case-study-big-falls/completed/02_flow_depth.ipynb
+        - file: 10-case-study-big-falls/completed/03_bed_motion.ipynb
     - title: "11 Good habits"
       children:
         - file: 11-good-habits/good-habits.md
