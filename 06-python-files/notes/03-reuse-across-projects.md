@@ -50,7 +50,7 @@ uv can set up the folders and `pyproject.toml` for you. From the folder where yo
 uv init --lib mytools
 ```
 
-This makes `mytools/pyproject.toml` and `mytools/src/mytools/__init__.py`. Put your modules (`.py` files) in `mytools/src/mytools/`. If your functions need other packages, add them from inside the `mytools` folder, for example `uv add numpy scipy`.
+This makes `mytools/pyproject.toml` and `mytools/src/mytools/__init__.py`, and also starts a Git repository in the folder, ready for [module 12](../../12-git-github/git-github.md). Put your modules (`.py` files) in `mytools/src/mytools/`. If your functions need other packages, add them from inside the `mytools` folder, for example `uv add numpy scipy`.
 
 ### Install it into another project
 
