@@ -61,6 +61,9 @@ project:
     - title: "07 Figures for papers"
       children:
         - file: 07-figures-for-papers/figures-for-papers.md
+        - file: 07-figures-for-papers/completed/01_journal_figures.ipynb
+        - file: 07-figures-for-papers/completed/02_multipanel_figures.ipynb
+        - file: 07-figures-for-papers/notes/01-figures-in-latex.md
     - title: "08 Pandas: working with data"
       children:
         - file: 08-pandas/pandas.md

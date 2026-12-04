@@ -1,0 +1,47 @@
+# Matplotlib style for figures in papers and theses.
+# Use it with:  plt.style.use('paper.mplstyle')
+# Text is 9 pt Computer Modern, matching a LaTeX document; figures are sized
+# for a single column (see paperfig.py for other widths).
+
+# ---- Fonts: Computer Modern, like LaTeX ----
+font.family:          serif
+font.serif:           cmr10, STIXGeneral, DejaVu Serif
+mathtext.fontset:     cm
+axes.formatter.use_mathtext: True   # proper minus signs with cmr10
+axes.unicode_minus:   True
+
+# ---- Font sizes (pt) ----
+font.size:            9
+axes.labelsize:       9
+axes.titlesize:       9
+legend.fontsize:      8
+xtick.labelsize:      8
+ytick.labelsize:      8
+
+# ---- Figure size and layout ----
+figure.figsize:       3.5, 2.6      # single column, inches
+figure.dpi:           150           # on-screen size in notebooks
+figure.constrained_layout.use: True # no overlapping labels, exact figure size
+
+# ---- Saving ----
+savefig.dpi:          300           # for PNG
+savefig.format:       pdf
+pdf.fonttype:         42            # embed fonts as TrueType (many journals require this)
+ps.fonttype:          42
+
+# ---- Lines, axes, and ticks ----
+lines.linewidth:      1.0
+lines.markersize:     4
+axes.linewidth:       0.6
+xtick.direction:      in
+ytick.direction:      in
+xtick.top:            True
+ytick.right:          True
+xtick.major.width:    0.6
+ytick.major.width:    0.6
+xtick.minor.width:    0.5
+ytick.minor.width:    0.5
+legend.frameon:       False
+
+# ---- Colors: Okabe-Ito palette, readable with color-vision deficiency ----
+axes.prop_cycle: cycler('color', ['0072B2', 'D55E00', '009E73', 'CC79A7', 'E69F00', '56B4E9', 'F0E442', '000000'])

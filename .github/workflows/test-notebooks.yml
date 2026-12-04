@@ -6,7 +6,7 @@ on:
   push:
     branches: [main]
     paths:
-      - '**/completed/*.ipynb'
+      - '**/completed/**'
       - '**/notebooks/*.ipynb'
       - 'tools/**'
       - '06-python-files/**'

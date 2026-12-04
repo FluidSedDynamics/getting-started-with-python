@@ -12,6 +12,9 @@ that copy, replaces every "# Solution" cell with a blank "# Your code here"
 cell. Any comment lines right after "# Solution" (hints) are kept. All outputs
 are cleared.
 
+Helper files that notebooks import or load (*.py and *.mplstyle) are copied
+from completed/ to notebooks/ unchanged.
+
 Run it from the repository root after editing a completed notebook:
 
     uv run python tools/make_student_versions.py
@@ -25,6 +28,7 @@ import sys
 from pathlib import Path
 
 MARKER = "# solution"
+HELPER_SUFFIXES = {".py", ".mplstyle"}
 
 
 def student_version(nb: dict) -> dict:
@@ -63,6 +67,15 @@ def main() -> int:
         if not check:
             target.parent.mkdir(exist_ok=True)
             target.write_text(text, encoding="utf-8")
+    helpers = [f for f in root.glob("*/completed/*") if f.suffix in HELPER_SUFFIXES]
+    for src in sorted(helpers):
+        target = src.parent.parent / "notebooks" / src.name
+        if target.exists() and target.read_bytes() == src.read_bytes():
+            continue
+        stale.append(target.relative_to(root))
+        if not check:
+            target.parent.mkdir(exist_ok=True)
+            target.write_bytes(src.read_bytes())
     for path in stale:
         print(("out of date: " if check else "wrote: ") + str(path))
     return 1 if (check and stale) else 0
