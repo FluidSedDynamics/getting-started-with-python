@@ -1,5 +1,5 @@
 ---
-title: Python for Science and Sediment
+title: Python for Water and Earth Science
 subtitle: Getting going with Python, Jupyter notebooks, and VS Code
 ---
 

@@ -1,6 +1,6 @@
 version: 1
 project:
-  title: Python for Science and Sediment
+  title: Python for Water and Earth Science
   description: Get set up with Python, Jupyter notebooks, and VS Code, and learn the scientific Python tools we use for river, fluid, and sediment research.
   authors:
     - name: Kyle Strom
@@ -101,5 +101,5 @@ project:
 site:
   template: book-theme
   options:
-    logo_text: Python for Science and Sediment
+    logo_text: Python for Water and Earth Science
     style: ./site.css

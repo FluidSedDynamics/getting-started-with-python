@@ -1,4 +1,4 @@
-# Python for Science and Sediment
+# Python for Water and Earth Science
 
 Getting going with Python, Jupyter notebooks, and VS Code for river, fluid, and sediment science.
 
