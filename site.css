@@ -1,0 +1,8 @@
+/* Custom styles for the website (see site.options.style in myst.yml). */
+
+/* Notebook figures are saved at twice their display resolution ("retina") so they
+   look sharp on high-resolution screens. The site would otherwise stretch them to
+   the full column width; keep them at about their normal size instead. */
+.myst-jp-nb-block img {
+  max-width: min(100%, 600px);
+}

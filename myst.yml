@@ -102,3 +102,4 @@ site:
   template: book-theme
   options:
     logo_text: Python for Science and Sediment
+    style: ./site.css
