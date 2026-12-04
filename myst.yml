@@ -74,6 +74,9 @@ project:
     - title: "09 SciPy: integrate, solve, fit"
       children:
         - file: 09-scipy/scipy.md
+        - file: 09-scipy/completed/01_integration.ipynb
+        - file: 09-scipy/completed/02_root_finding.ipynb
+        - file: 09-scipy/completed/03_curve_fitting.ipynb
     - title: "10 Case study: will Big Falls flood?"
       children:
         - file: 10-case-study-big-falls/case-study-big-falls.md
