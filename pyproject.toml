@@ -1,0 +1,21 @@
+[project]
+name = "getting-started-with-python"
+version = "0.1.0"
+description = "Getting started with Python and Jupyter notebooks for river, fluid, and sediment science."
+readme = "README.md"
+requires-python = ">=3.12"
+# The scientific Python stack used in every lesson.
+# Keep this list in sync with environment.yml (the Miniforge option); CI checks that they match.
+dependencies = [
+    "numpy>=2.1",
+    "scipy>=1.14",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "ipympl>=0.9",
+    "ipykernel>=6.29",
+    "jupyterlab>=4.2",
+]
+
+[tool.uv]
+# This repository is a set of lessons, not an installable package.
+package = false

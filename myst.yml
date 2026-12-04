@@ -1,0 +1,66 @@
+version: 1
+project:
+  title: Python for Science and Sediment
+  description: Get set up with Python, Jupyter notebooks, and VS Code, and learn the scientific Python tools we use for river, fluid, and sediment research.
+  authors:
+    - name: Kyle Strom
+  github: FluidSedDynamics/getting-started-with-python
+  license:
+    code: MIT
+    content: CC-BY-NC-4.0
+  jupyter: false
+  exclude:
+    - README.md
+    - LICENSE-CONTENT
+    - "**/.ipynb_checkpoints/**"
+    - "*/notebooks/**"
+    - ".venv/**"
+  toc:
+    - file: index.md
+    - title: "00 Why code?"
+      children:
+        - file: 00-why-code/index.md
+    - title: "01 Set up your computer"
+      children:
+        - file: 01-setup/index.md
+        - file: 01-setup/notes/01-uv-and-vscode.md
+        - file: 01-setup/notes/02-miniforge.md
+        - file: 01-setup/notes/03-colab.md
+        - file: 01-setup/completed/check_install.ipynb
+        - file: 01-setup/notes/04-troubleshooting.md
+    - title: "02 Jupyter notebooks in VS Code"
+      children:
+        - file: 02-jupyter-vscode/index.md
+        - file: 02-jupyter-vscode/completed/01_notebook_tour.ipynb
+        - file: 02-jupyter-vscode/notes/01-markdown-latex-reference.md
+    - title: "03 Python basics"
+      children:
+        - file: 03-python-basics/index.md
+    - title: "04 NumPy: arrays and math"
+      children:
+        - file: 04-numpy/index.md
+    - title: "05 Plotting with Matplotlib"
+      children:
+        - file: 05-plotting/index.md
+    - title: "06 Figures for papers"
+      children:
+        - file: 06-figures-for-papers/index.md
+    - title: "07 Pandas: working with data"
+      children:
+        - file: 07-pandas/index.md
+    - title: "08 SciPy: integrate, solve, fit"
+      children:
+        - file: 08-scipy/index.md
+    - title: "09 Case study: will Big Falls flood?"
+      children:
+        - file: 09-case-study-big-falls/index.md
+    - title: "10 Good habits"
+      children:
+        - file: 10-good-habits/index.md
+    - title: "11 Git and GitHub"
+      children:
+        - file: 11-git-github/index.md
+site:
+  template: book-theme
+  options:
+    logo_text: Python for Science and Sediment

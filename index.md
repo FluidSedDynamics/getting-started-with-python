@@ -1,0 +1,60 @@
+---
+title: Python for Science and Sediment
+subtitle: Getting going with Python, Jupyter notebooks, and VS Code
+---
+
+This site gets new students in our group up and running with **scientific Python**. We use Python to process field and lab data, make figures for papers, and solve the equations behind our theory and models. We do not build apps. Everything here is aimed at doing science.
+
+You will learn to:
+
+- install Python on your own computer and run Jupyter notebooks in **VS Code**
+- write notebooks that mix code, text, and **LaTeX math**, the same math you write in papers
+- use the core tools: **NumPy**, **Matplotlib**, **pandas**, and **SciPy**
+- make figures that drop straight into a LaTeX manuscript
+- keep your work under version control with **Git and GitHub**
+
+## How to use this site
+
+Work through the modules in order. Most modules have three parts:
+
+| Part | What it is |
+|---|---|
+| **Notes** | Short reading on this site |
+| **Notebook** | A worked notebook you can read here, then download or open in Colab and run yourself |
+| **Practice** | Exercises to check that it stuck |
+
+Each module's notebook comes in two versions. The *student version* has blanks for you to fill in. The *completed version* (the one shown on this site) has the answers and outputs.
+
+```{tip}
+Type the code yourself instead of copying and pasting it. It is slower, but you will remember it.
+```
+
+## The modules
+
+| # | Module | You will be able to... |
+|---|---|---|
+| 00 | [Why code?](00-why-code/index.md) | explain what Python does for field, lab, and theory work |
+| 01 | [Set up your computer](01-setup/index.md) | run a notebook on your own machine with uv and VS Code |
+| 02 | [Jupyter notebooks in VS Code](02-jupyter-vscode/index.md) | write Markdown and LaTeX math, and run cells |
+| 03 | [Python basics](03-python-basics/index.md) | use variables, functions, lists, and loops |
+| 04 | [NumPy](04-numpy/index.md) | do math on whole arrays of data at once |
+| 05 | [Plotting with Matplotlib](05-plotting/index.md) | make clear, labeled plots |
+| 06 | [Figures for papers](06-figures-for-papers/index.md) | make figures sized and styled for a LaTeX manuscript |
+| 07 | [Pandas](07-pandas/index.md) | load, clean, and analyze USGS gage data |
+| 08 | [SciPy](08-scipy/index.md) | integrate, solve equations, and fit curves |
+| 09 | [Case study: will Big Falls flood?](09-case-study-big-falls/index.md) | put it all together on a real question |
+| 10 | [Good habits](10-good-habits/index.md) | organize projects and read error messages |
+| 11 | [Git and GitHub](11-git-github/index.md) | track your work and share it |
+
+## Getting the files
+
+The fastest way to get everything is to download this repository:
+
+1. Go to the [GitHub repository](https://github.com/FluidSedDynamics/getting-started-with-python).
+2. Click the green **Code** button, then **Download ZIP**, and unzip it somewhere sensible, such as your `Documents` folder. (The unzipped folder is named `getting-started-with-python-main`. You can rename it to `getting-started-with-python`.).
+
+Once you reach [module 11](11-git-github/index.md) you will learn the better way, `git clone`.
+
+## Where to go next
+
+After this site, the course [Modeling of Environmental Flows](https://kstrm.github.io/modeling-environmental-flows/) uses the same tools to solve ODEs and PDEs for rivers and estuaries.

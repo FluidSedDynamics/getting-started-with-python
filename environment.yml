@@ -1,0 +1,16 @@
+# Conda environment for the Miniforge option (and for Binder).
+# Create it with:   conda env create -f environment.yml
+# Use it with:      conda activate pyscience
+# Keep the package list in sync with pyproject.toml; CI checks that they match.
+name: pyscience
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy>=2.1
+  - scipy>=1.14
+  - pandas>=2.2
+  - matplotlib>=3.9
+  - ipympl>=0.9
+  - ipykernel>=6.29
+  - jupyterlab>=4.2

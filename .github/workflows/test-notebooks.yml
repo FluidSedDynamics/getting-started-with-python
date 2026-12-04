@@ -1,0 +1,51 @@
+name: Test notebooks
+
+# Re-runs every completed notebook from scratch in a fresh uv environment,
+# so a change that breaks a notebook (or a library update) is caught early.
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/completed/*.ipynb'
+      - 'pyproject.toml'
+      - 'environment.yml'
+      - '.github/workflows/test-notebooks.yml'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  run-notebooks:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Check environment.yml matches pyproject.toml
+        if: runner.os == 'Linux'
+        run: |
+          uv run --no-project --with pyyaml python - <<'PY'
+          import tomllib, yaml, re
+          name = lambda s: re.split(r'[<>=!~ ]', s, 1)[0].lower()
+          py = sorted(name(d) for d in tomllib.load(open('pyproject.toml', 'rb'))['project']['dependencies'])
+          env = sorted(name(d) for d in yaml.safe_load(open('environment.yml'))['dependencies'] if not d.startswith('python'))
+          assert py == env, f'environment.yml is out of sync with pyproject.toml:\n{py}\n{env}'
+          PY
+      - name: Install the lesson environment
+        run: uv sync
+      - name: Execute completed notebooks
+        shell: bash
+        run: |
+          status=0
+          for nb in */completed/*.ipynb; do
+            echo "::group::$nb"
+            (cd "$(dirname "$nb")" && uv run --with nbconvert jupyter nbconvert --to notebook --execute \
+                --ExecutePreprocessor.timeout=300 --output-dir="$RUNNER_TEMP" "$(basename "$nb")") || { echo "::error file=$nb::notebook failed"; status=1; }
+            echo "::endgroup::"
+          done
+          exit $status
