@@ -67,6 +67,10 @@ project:
     - title: "08 Pandas: working with data"
       children:
         - file: 08-pandas/pandas.md
+        - file: 08-pandas/completed/01_dataframes.ipynb
+        - file: 08-pandas/completed/02_time_series_15min.ipynb
+        - file: 08-pandas/completed/03_annual_peaks.ipynb
+        - file: 08-pandas/notes/01-getting-usgs-data.md
     - title: "09 SciPy: integrate, solve, fit"
       children:
         - file: 09-scipy/scipy.md
