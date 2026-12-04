@@ -86,6 +86,11 @@ project:
     - title: "11 Good habits"
       children:
         - file: 11-good-habits/good-habits.md
+        - file: 11-good-habits/notes/01-project-structure.md
+        - file: 11-good-habits/completed/01_files_and_paths.ipynb
+        - file: 11-good-habits/completed/02_errors_and_debugging.ipynb
+        - file: 11-good-habits/notes/03-readable-code.md
+        - file: 11-good-habits/notes/02-matlab-to-python.md
     - title: "12 Git and GitHub"
       children:
         - file: 12-git-github/git-github.md
